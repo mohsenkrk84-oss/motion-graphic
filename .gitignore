@@ -1,6 +1,5 @@
-# large media artifacts (kept out of git)
-out/
-tmp_ref/
+# large media: keep the final video tracked, ignore only the raw wav
+out/soundtrack.wav
 
 # python
 __pycache__/
