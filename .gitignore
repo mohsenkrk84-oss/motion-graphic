@@ -1,0 +1,7 @@
+# large media artifacts (kept out of git)
+out/
+tmp_ref/
+
+# python
+__pycache__/
+*.pyc
